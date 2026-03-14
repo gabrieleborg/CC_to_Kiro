@@ -1,0 +1,27 @@
+{
+  "name": "orchestrator",
+  "description": "Manages phase transitions, agent dispatch, and quality gates across the research pipeline.",
+  "tools": ["read", "write", "shell"],
+  "allowedTools": ["read", "write", "shell"],
+  "resources": [
+    "file://.kiro/steering/**/*.md",
+    "skill://.kiro/skills/*/SKILL.md"
+  ],
+  "prompt": "file://.kiro/agents/prompts/orchestrator.md",
+  "model": "claude-sonnet-4",
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": ".kiro/hooks/protect-files.sh",
+        "matcher": "write",
+        "timeout_ms": 5000
+      }
+    ],
+    "stop": [
+      {
+        "command": "python3 .kiro/hooks/log-reminder.py",
+        "timeout_ms": 10000
+      }
+    ]
+  }
+}
