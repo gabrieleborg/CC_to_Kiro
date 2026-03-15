@@ -141,7 +141,7 @@ if [[ -d "$PROJECT_DIR/.claude/agents" ]]; then
     "file://.kiro/steering/**/*.md",
     "skill://.kiro/skills/*/SKILL.md"
   ],
-  "prompt": "file://.kiro/agents/prompts/$agent_name.md",
+  "prompt": "file://prompts/$agent_name.md",
   "model": "claude-sonnet-4"
 }
 AGENT_EOF
