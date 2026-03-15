@@ -105,6 +105,7 @@ The cleanup script removes: `.claude/`, `CLAUDE.md`, `MEMORY.md`, `AGENTS.md`, a
 
 ## Deeper Reading
 
+- **TOOL_MAPPING.md** — how to replace generic tool placeholders with actual Kiro tool names
 - **GUIDE.md** — step-by-step migration instructions with examples
 - **ARCHITECTURE_MAP.md** — side-by-side comparison of both systems
 - **CHECKLIST.md** — track your migration progress
